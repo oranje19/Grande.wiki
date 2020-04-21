@@ -78,7 +78,6 @@
 | id | integer | not null, primary key |
 | user_id     | string      |   not null, indexed, foreign key |
 | story_id | integer | not null, indexed, foreign key |
-| date | datetime | not null |
 | created_at | datetime | not null |
 | updated _at | datetime | not null |
 
