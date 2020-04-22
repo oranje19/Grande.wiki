@@ -71,7 +71,7 @@
 * index on `followerd_id`
 
 
-## **`likes`**
+## **`claps`**
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
