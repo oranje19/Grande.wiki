@@ -8,7 +8,7 @@
                     commentedStoryIds: [2,5,8],
                     clappedStoryIds: [3,6,8,11],
                     followerIds: [1,3,7,9],
-                    followingIds: [2,4,8,10],
+                    followingIds: [2,4,8,10]
                 },
                 2: {
                     id: 9,
@@ -17,7 +17,7 @@
                     commentedStoryIds: [3,6,9],
                     clappedStoryIds: [4,7,9,12],
                     followerIds: [1,3,7,9],
-                    followingIds: [2,4,8,10],
+                    followingIds: [2,4,8,10]
                 }
 
             },
