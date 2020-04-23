@@ -35,5 +35,5 @@
 * `DELETE /api/stories/:story_id/claps` - unclap a story
 
 ### **`categories`**
-* `GET /api/categories/:id` - show category of the story
+* `GET /api/categories/:id` - show a category with the stories
 * `GET /api/categories` - show all categories
