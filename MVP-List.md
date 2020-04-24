@@ -43,5 +43,5 @@ Grande, a Medium clone, is an online publishing platform that taps into the brai
 ### 11. Touchup Styling CSS (05/08/2020, 0.5 days)
 
 ## Bonus
-### Bookmark
+### Bookmarks
 * User can use bookmarks to save stories and comments
