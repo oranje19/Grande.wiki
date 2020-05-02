@@ -4,7 +4,7 @@ Grande compiles ideas and perspectives you won't find anywhere else. It is influ
 
 # Grande Proposal
 
-[Grande Heroku]() (this link doesn't work yet 💯)
+[Grande Heroku](http://grandestar.herokuapp.com/) (this link works now 💯)
 
 + [MVP List](https://github.com/oranje19/Grande/wiki/MVP-List)
 + [Database Schema](https://github.com/oranje19/Grande/wiki/Database-Schema)
